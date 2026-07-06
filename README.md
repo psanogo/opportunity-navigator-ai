@@ -1,4 +1,4 @@
-# opportunity-navigator-ai
+
 # Opportunity Navigator AI
 
 Turning Opportunities Into Action 🚀
